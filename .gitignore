@@ -1,0 +1,13 @@
+node_modules/
+.next/
+.env
+.env.local
+.env.*.local
+tsconfig.tsbuildinfo
+data/kayrapod.db*
+data/.podfinch-master.key
+data/masters/
+data/outputs/
+data/backups/
+.tmp-tests/
+.agents/
